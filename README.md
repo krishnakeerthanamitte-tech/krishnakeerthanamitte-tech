@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Krishna 👋
 
-<!--
-**krishnakeerthanamitte-tech/krishnakeerthanamitte-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First year CSE (Applied AI) student  
+💻 Interested in Full Stack Web Development  
+🚀 Currently learning React & Web Development  
 
-Here are some ideas to get you started:
+## 🔧 Skills
+- HTML, CSS, JavaScript
+- Basics of React
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Projects
+- Local Storage Custom Hook (React)
+- Basic Web Development Projects
+
+## 📫 Contact
+- Email: your-email@example.com
