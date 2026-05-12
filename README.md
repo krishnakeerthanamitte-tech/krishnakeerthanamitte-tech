@@ -8,6 +8,8 @@
 - HTML, CSS, JavaScript
 - Basics of React
 - Git & GitHub
+- Python
+- Node.js
 
 ## 📌 Projects
 - Local Storage Custom Hook (React)
